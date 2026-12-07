@@ -1,4 +1,4 @@
-# EasyDocument pitch
+# [EasyDocument](https://easydocument.ai) pitch
 
 Make a personalised EasyDocument.ai pitch PDF for any prospect, ready to send on WhatsApp.
 

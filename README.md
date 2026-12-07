@@ -1,4 +1,4 @@
-# EasyDocument pitch
+# [EasyDocument](https://easydocument.ai) pitch
 
 A Claude skill that makes a personalised [EasyDocument.ai](https://easydocument.ai) pitch PDF for any prospect, ready to send on WhatsApp.
 
