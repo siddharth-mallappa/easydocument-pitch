@@ -1,0 +1,8 @@
+{
+  "name": "easydocument-pitch",
+  "version": "1.0.0",
+  "description": "Make a personalised EasyDocument.ai pitch PDF for any prospect, ready to send on WhatsApp. Claude asks you about the prospect, turns your answers into clear benefits, and hands you the PDF.",
+  "author": { "name": "EasyDocument.ai", "url": "https://easydocument.ai" },
+  "homepage": "https://easydocument.ai",
+  "keywords": ["sales", "pitch", "pdf", "documents", "whatsapp"]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "easydocument",
+  "owner": { "name": "EasyDocument.ai", "url": "https://easydocument.ai" },
+  "plugins": [
+    { "name": "easydocument-pitch", "source": "./easydocument-pitch", "description": "Make a personalised EasyDocument.ai pitch PDF for any prospect, ready to send on WhatsApp." }
+  ]
+}
